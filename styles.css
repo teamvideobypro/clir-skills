@@ -200,7 +200,7 @@ section { padding: 80px 0; }
 .footer-bottom { border-top: 1px solid var(--border-dark); padding-top: 20px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.55); }
 
 /* REVEAL ANIMATION */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+.reveal { opacity: 1; transform: none; transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
 
 /* MODALS */
