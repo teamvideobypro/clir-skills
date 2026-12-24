@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- 1. CONSOLEV-STYLE CLEAN TOP NAVIGATION -->
+  <!-- STICKY HEADER -->
   <header class="site-header" id="top">
     <div class="container nav-inner">
       <a href="#top" class="brand-logo" aria-label="CLIR Skills Home">
@@ -30,10 +30,11 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#approach">What We Do</a>
+        <a href="#results">Results</a>
+        <a href="#challenge">The Challenge</a>
+        <a href="#approach">Our Approach</a>
         <a href="#programs">Programs</a>
         <a href="#how">How It Works</a>
-        <a href="#results">Results</a>
         <a href="#about">About</a>
         <a href="#books">Books</a>
         <a href="#insights">Insights</a>
@@ -42,7 +43,7 @@
       <div class="nav-actions">
         <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer" class="nav-ext-link">TwelveSkills.com ↗</a>
         <button type="button" class="btn btn-pill btn-red btn-sm" data-open-modal="booking-modal">
-          Book a Free Call <span class="btn-arrow">→</span>
+          Book a 20-minute call <span class="btn-arrow">→</span>
         </button>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -51,20 +52,21 @@
     </div>
 
     <div class="mobile-nav" id="mobileNav" hidden>
-      <a href="#approach">What We Do</a>
+      <a href="#results">Results</a>
+      <a href="#challenge">The Challenge</a>
+      <a href="#approach">Our Approach</a>
       <a href="#programs">Programs</a>
       <a href="#how">How It Works</a>
-      <a href="#results">Results</a>
       <a href="#about">About</a>
       <a href="#books">Books</a>
       <a href="#insights">Insights</a>
       <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer">TwelveSkills.com ↗</a>
-      <button type="button" class="btn btn-pill btn-red btn-full" data-open-modal="booking-modal">Book a Free Call →</button>
+      <button type="button" class="btn btn-pill btn-red btn-full" data-open-modal="booking-modal">Book a 20-minute call →</button>
     </div>
   </header>
 
   <main>
-    <!-- 2. CONSOLEV FULL-BLEED EDITORIAL HERO -->
+    <!-- HERO SECTION -->
     <section class="consolev-hero">
       <img
         src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80"
@@ -82,108 +84,174 @@
             </p>
             <div class="hero-cta-row">
               <button type="button" class="btn btn-pill btn-red" data-open-modal="booking-modal">
-                Book a 20-Minute Call <span class="btn-arrow">→</span>
+                Book a 20-minute call <span class="btn-arrow">→</span>
               </button>
               <button type="button" class="btn btn-pill btn-glass" data-open-modal="resources-modal">
                 Download Free Tip Sheets
               </button>
             </div>
-          </div>
-
-          <div class="hero-glass-box">
-            <span class="glass-eyebrow">TWELVE SKILLS ASSESSMENT</span>
-            <p>Or take the free Twelve Skills self-assessment to pinpoint growth areas.</p>
-            <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer" class="glass-link">Take the Self-Assessment →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. CENTERED EDITORIAL STATEMENT + LOGO STRIP -->
-    <section class="statement-band band-paper" id="challenge">
-      <div class="container">
-        <div class="centered-statement reveal">
-          <span class="eyebrow">THE CHALLENGE</span>
-          <h2>When experts don't lead, the <em>business pays.</em></h2>
-          <p class="section-lead">
-            The technical skills that earned the promotion aren't the leadership skills the new role demands. The cost isn't one stalled career. It's the bench you don't have when you need it.
-          </p>
-        </div>
-
-        <div class="logo-strip-row" id="results">
-          <span class="wordmark">TELUS</span>
-          <span class="wordmark">MCA</span>
-          <span class="wordmark">HARBERT</span>
-          <span class="logo-note">Logo display pending client approval</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. ROUNDED DARK CARD: 4-COLUMN PRINCIPLES (OUR APPROACH) -->
-    <section class="dark-card-section band-paper" id="approach">
-      <div class="container">
-        <div class="rounded-dark-box band-night reveal">
-          <div class="dark-box-header">
-            <div>
-              <span class="eyebrow eyebrow-light">OUR APPROACH</span>
-              <h2>Your organization becomes the <em>teaching case.</em></h2>
-            </div>
-            <p class="dark-box-sub">
-              Every skill is applied to a real business challenge—so your company improves while your leaders develop. Value during the program, not after it.
+            <p class="hero-micro-link">
+              <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer">Take the free Twelve Skills self-assessment →</a>
             </p>
           </div>
 
-          <div class="four-dark-cards">
-            <div class="dark-mini-card">
-              <span class="dark-num">01</span>
-              <h3>Choose the challenge</h3>
-              <p>At kickoff, each leader and their sponsor pick a live business challenge (a stalled project, team bottleneck, or broken process).</p>
+          <div class="hero-glass-box">
+            <span class="glass-eyebrow">CORPORATE OFFICE WORKSHOPS</span>
+            <p>15–30 managers in a modern company office—applying skills to live business challenges.</p>
+            <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer" class="glass-link">TwelveSkills.com ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. TOP SOCIAL PROOF & TESTIMONIALS (RIGHT BELOW HERO, #F2EFE9 SAND) -->
+    <section class="social-proof-band band-sand" id="results">
+      <div class="container">
+        <div class="logos-top-row">
+          <span class="eyebrow">TRUSTED BY LEADERS ACROSS TELECOM, CONSTRUCTION &amp; ENTERPRISE</span>
+          <span class="logo-note">Client logos pending approval</span>
+        </div>
+        <div class="logo-strip-row">
+          <span class="wordmark">TELUS</span>
+          <span class="wordmark-sep" aria-hidden="true">|</span>
+          <span class="wordmark">MCA</span>
+          <span class="wordmark-sep" aria-hidden="true">|</span>
+          <span class="wordmark">HARBERT</span>
+        </div>
+
+        <div class="two-col-quotes">
+          <article class="quote-card">
+            <span class="quote-tag">EXECUTIVE SPONSOR</span>
+            <blockquote>“[Sponsor quote about a measurable business result and stronger leadership bench strength during the program.]”</blockquote>
+            <cite>[SPONSOR NAME, TITLE, COMPANY]</cite>
+          </article>
+          <article class="quote-card">
+            <span class="quote-tag">PROGRAM PARTICIPANT</span>
+            <blockquote>“[Participant quote, ideally from a technical specialist who was promoted into a leadership role.]”</blockquote>
+            <cite>[PARTICIPANT NAME, TITLE, COMPANY]</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THE CHALLENGE (ALL 3 BUSINESS COSTS, #FAF8F5 PAPER) -->
+    <section class="challenge-band band-paper" id="challenge">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">THE CHALLENGE</span>
+          <h2>When experts don't lead, the <em>business pays.</em></h2>
+          <p class="section-lead"><em>The skills that earned the promotion aren't the skills the new role needs.</em></p>
+        </div>
+
+        <div class="three-col-grid">
+          <div class="challenge-card">
+            <div class="top-rule-teal"></div>
+            <h3>Promotions that backfire</h3>
+            <p>Your best specialist becomes a struggling manager, and the team's performance slips.</p>
+          </div>
+          <div class="challenge-card">
+            <div class="top-rule-teal"></div>
+            <h3>No bench when it matters</h3>
+            <p>When a key role opens, no one is ready, so you hire from outside or leave the seat empty.</p>
+          </div>
+          <div class="challenge-card">
+            <div class="top-rule-teal"></div>
+            <h3>Executives pulled down</h3>
+            <p>Senior leaders get pulled back into problems their managers should own, and strategic work waits.</p>
+          </div>
+        </div>
+
+        <div class="callout-bar">
+          <em>The cost isn't one stalled career. It's the bench you don't have when you need it.</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR APPROACH: 3 STEPS + 4-STAGE WEEKLY CYCLE (#143033 NIGHT) -->
+    <section class="approach-band band-night" id="approach">
+      <div class="container">
+        <div class="dark-box-header">
+          <div>
+            <span class="eyebrow eyebrow-light">OUR APPROACH</span>
+            <h2>Your organization becomes the <em>teaching case.</em></h2>
+          </div>
+          <p class="dark-box-sub">
+            Every skill is applied to a real business challenge—so your company improves while your leaders develop. Value during the program, not after it.
+          </p>
+        </div>
+
+        <div class="approach-split">
+          <!-- Left Column: 3 Sequential Steps -->
+          <div class="approach-steps">
+            <div class="approach-step">
+              <span class="step-num">Step 01</span>
+              <div>
+                <h3>Choose the challenge</h3>
+                <p>At kickoff, each leader and their manager pick a live business challenge: a stalled project, a team issue, or a process to fix.</p>
+              </div>
             </div>
-            <div class="dark-mini-card">
-              <span class="dark-num">02</span>
-              <h3>Work it every week</h3>
-              <p>Each new skill is applied to that live challenge in daily work, guided by an ICF-credentialed coach.</p>
+            <div class="approach-step">
+              <span class="step-num">Step 02</span>
+              <div>
+                <h3>Work it every week</h3>
+                <p>Each new skill is applied to that challenge in daily work, with the coach setting up the application.</p>
+              </div>
             </div>
-            <div class="dark-mini-card">
-              <span class="dark-num">03</span>
-              <h3>Show the results</h3>
-              <p>Coaches track progress each cycle, culminating in a sponsor readout of tangible business outcomes.</p>
+            <div class="approach-step">
+              <span class="step-num">Step 03</span>
+              <div>
+                <h3>Show the results</h3>
+                <p>Coaches track progress each cycle. Sponsors see business outcomes in the final readout.</p>
+              </div>
             </div>
-            <div class="dark-mini-card">
-              <span class="dark-num">04</span>
-              <h3>Micro-cycle rhythm</h3>
-              <p>One skill per week: Review, Instruct, Apply, and Reflect in just 90 minutes of live session time.</p>
+          </div>
+
+          <!-- Right Column: Interactive Circular Cycle Diagram -->
+          <div class="cycle-explorer-card">
+            <span class="eyebrow eyebrow-light">MICRO SKILL-BUILDING CYCLE · ONE SKILL PER WEEK</span>
+            <div class="cycle-interactive-wrap">
+              <div class="cycle-diagram" role="tablist" aria-label="Micro Skill-Building Cycle">
+                <div class="cycle-ring" aria-hidden="true"></div>
+                <div class="cycle-center">
+                  <span class="cycle-center-title">Micro<br/>Cycle</span>
+                  <span class="cycle-center-sub">One skill / wk</span>
+                </div>
+                <button type="button" class="cycle-node node-top is-active" data-cycle="review" role="tab" aria-selected="true">
+                  <span class="node-num">01</span>
+                  <span class="node-label">Review</span>
+                </button>
+                <button type="button" class="cycle-node node-right" data-cycle="instruct" role="tab" aria-selected="false">
+                  <span class="node-num">02</span>
+                  <span class="node-label">Instruct</span>
+                </button>
+                <button type="button" class="cycle-node node-bottom node-red" data-cycle="apply" role="tab" aria-selected="false">
+                  <span class="node-num">03</span>
+                  <span class="node-label">Apply</span>
+                </button>
+                <button type="button" class="cycle-node node-left" data-cycle="reflect" role="tab" aria-selected="false">
+                  <span class="node-num">04</span>
+                  <span class="node-label">Reflect</span>
+                </button>
+              </div>
+
+              <div class="cycle-detail-card" id="cycleDetailCard" role="tabpanel">
+                <div class="cycle-detail-top">
+                  <span class="cycle-detail-num" id="cycleNum">01</span>
+                  <h3 id="cycleTitle">Review</h3>
+                </div>
+                <p id="cycleAction">Assess the skill and tailor content to the organization's needs.</p>
+                <div class="cycle-output">
+                  <span class="output-label">OUTPUT:</span>
+                  <span id="cycleOutput">A focused, tailored session</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. CIRCULAR PORTRAIT + EDITORIAL QUOTE SPLIT (FOUNDERS) -->
-    <section class="founder-circle-band band-paper" id="about">
-      <div class="container founder-circle-grid reveal">
-        <div class="circle-portrait-wrap">
-          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="Laura Downing" class="circle-portrait-img" />
-          <div class="portrait-pill">Laura Downing · Co-Founder &amp; CEO</div>
-        </div>
-
-        <div class="founder-editorial-copy">
-          <span class="eyebrow">ABOUT CLIR SKILLS</span>
-          <h2>A published framework, taught at <em>Ivy League institutions.</em></h2>
-          <p>
-            Founded by <strong>Laura Downing</strong> (teaches <em>Building Leadership Skills</em> at Harvard Extension School; co-founder of the Balanced Scorecard Collaborative) and <strong>Ed Barrows</strong> (Professor of the Practice of Leadership at Brown University; retired Marine Corps Lieutenant Colonel; ICF-credentialed coach).
-          </p>
-          <p class="italic-quote">
-            “Woman- and veteran-owned, with 30+ years in leadership development and strategy consulting.”
-          </p>
-          <button type="button" class="btn btn-pill btn-outline-teal" data-open-modal="booking-modal">
-            Book a 20-Minute Call <span class="btn-arrow">→</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. HORIZONTAL SERVICE LIST ROWS (PROGRAMS) -->
+    <!-- PROGRAMS (NO PRICES, #FAF8F5 PAPER) -->
     <section class="services-list-band band-paper" id="programs">
       <div class="container">
         <div class="list-header-row">
@@ -197,21 +265,21 @@
         </div>
 
         <div class="consolev-service-list">
-          <div class="service-list-row reveal">
+          <div class="service-list-row">
             <span class="row-num">01</span>
             <h3>Level Up Leaders</h3>
-            <p>A 12-week cohort for up to 10 technical and functional managers. Includes 12 weekly 90-minute cycles, pre/post <em>Twelve Skills</em> assessment, two 1-on-1 coaching sessions, and final Sponsor Readout. <em>("Level Up in 6" option available.)</em></p>
+            <p>A 12-week cohort for up to 10 technical and functional managers. Includes 12 weekly 90-minute cycles, pre/post <em>Twelve Skills</em> assessment, two 1-on-1 coaching sessions, and final Sponsor Readout. <em>("Level Up in 6" option also available.)</em></p>
             <button type="button" class="row-btn" data-open-modal="booking-modal">Inquire →</button>
           </div>
 
-          <div class="service-list-row reveal">
+          <div class="service-list-row">
             <span class="row-num">02</span>
             <h3>The 1% Team</h3>
             <p>A high-impact, one-day introduction for 15 to 40 participants—built on <em>Twelve Skills for Teams</em> and marginal gains. Every participant leaves with a personal 1% action plan for the next day.</p>
             <button type="button" class="row-btn" data-open-modal="booking-modal">Inquire →</button>
           </div>
 
-          <div class="service-list-row reveal">
+          <div class="service-list-row">
             <span class="row-num">03</span>
             <h3>Executive Coaching</h3>
             <p>One-on-one executive coaching with an ICF-credentialed coach for individual senior leaders as a targeted add-on.</p>
@@ -221,7 +289,7 @@
       </div>
     </section>
 
-    <!-- 7. STICKY LEFT + 2x2 GRID RIGHT (HOW IT WORKS + INTERACTIVE CYCLE) -->
+    <!-- HOW IT WORKS (#F2EFE9 SAND) -->
     <section class="sticky-process-band band-sand" id="how">
       <div class="container sticky-split-grid">
         <div class="sticky-left">
@@ -231,22 +299,22 @@
         </div>
 
         <div class="process-grid-2x2">
-          <div class="process-tile reveal">
+          <div class="process-tile">
             <span class="tile-num">01</span>
             <h3>Talk</h3>
             <p>A 20-minute consultation call about your leaders, goals, and live business challenges.</p>
           </div>
-          <div class="process-tile reveal">
+          <div class="process-tile">
             <span class="tile-num">02</span>
             <h3>Assess</h3>
             <p>Participants complete the <em>Twelve Skills</em> baseline self-assessment to pinpoint growth areas.</p>
           </div>
-          <div class="process-tile reveal">
+          <div class="process-tile">
             <span class="tile-num">03</span>
             <h3>Practice</h3>
             <p>Leaders apply one skill per week to a real business challenge with cohort and 1-on-1 coaching.</p>
           </div>
-          <div class="process-tile reveal">
+          <div class="process-tile">
             <span class="tile-num">04</span>
             <h3>Measure</h3>
             <p>Final sponsor readout documenting business outcomes achieved and pre/post skill gains.</p>
@@ -255,144 +323,178 @@
       </div>
     </section>
 
-    <!-- 8. 3-COLUMN PHOTO-TOP CARDS (BOOKS & INSIGHTS) -->
-    <section class="books-insights-band band-paper" id="books">
-      <div class="container" id="insights">
+    <!-- 4. ABOUT THE FOUNDERS: BOTH LAURA DOWNING & ED BARROWS (#EBF3F4 SOFT TEAL TINT) -->
+    <section class="founders-tint-band band-tint" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">ABOUT CLIR SKILLS</span>
+          <h2>A published framework, taught at <em>Ivy League institutions.</em></h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-item">
+            <h4>Published framework</h4>
+            <p>Authors of <em>Twelve Skills</em> and <em>Twelve Skills for Teams</em>.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>Taught at Harvard, Brown and Emeritus</h4>
+            <p>Academic rigor applied directly to real corporate challenges.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>Proven with clients</h4>
+            <p>Delivered for leadership teams at TELUS, MCA, and Harbert.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>Coaches, not lecturers</h4>
+            <p>Woman- and veteran-owned with 30 years in leadership development.</p>
+          </div>
+        </div>
+
+        <div class="founders-grid">
+          <article class="founder-card">
+            <div class="founder-media-row">
+              <div class="founder-photo-slot">
+                <span>[Headshot Placeholder: Laura Downing]</span>
+              </div>
+              <div class="founder-photo-slot">
+                <span>[Corporate Office Workshop Placeholder: Laura Downing facilitating 15–30 leaders in a modern company office]</span>
+              </div>
+            </div>
+            <span class="eyebrow">CO-FOUNDER, CEO</span>
+            <h3>Laura Downing</h3>
+            <p>Teaches <em>Building Leadership Skills</em> at Harvard Extension School, built on the Twelve Skills framework. Co-founder of the Balanced Scorecard Collaborative.</p>
+          </article>
+
+          <article class="founder-card">
+            <div class="founder-media-row">
+              <div class="founder-photo-slot">
+                <span>[Headshot Placeholder: Ed Barrows]</span>
+              </div>
+              <div class="founder-photo-slot">
+                <span>[Corporate Office Workshop Placeholder: Ed Barrows coaching 15–30 leaders in an executive boardroom]</span>
+              </div>
+            </div>
+            <span class="eyebrow">CO-FOUNDER, PRESIDENT</span>
+            <h3>Ed Barrows</h3>
+            <p>Professor of the Practice of Leadership at Brown University. Retired Marine Corps lieutenant colonel. ICF-credentialed coach.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DEDICATED "THE BOOKS & WORKBOOKS" SHOWCASE (#FAF8F5 PAPER) -->
+    <section class="books-band band-paper" id="books">
+      <div class="container">
         <div class="list-header-row">
           <div>
-            <span class="eyebrow">BOOKS, WORKBOOKS &amp; INSIGHTS</span>
-            <h2>The published framework. <em>Practical progress.</em></h2>
+            <span class="eyebrow">THE BOOKS &amp; WORKBOOKS</span>
+            <h2>The published framework behind <em>every cohort.</em></h2>
           </div>
-          <button type="button" class="btn btn-pill btn-outline-teal btn-sm" data-open-modal="resources-modal">
-            Download Free Tip Sheets →
-          </button>
+          <div class="books-actions">
+            <button type="button" class="btn btn-pill btn-red btn-sm" data-open-modal="resources-modal">
+              Download Free Tip Sheets &amp; Workbooks
+            </button>
+            <a href="https://twelveskills.com" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-outline-teal btn-sm">
+              Visit TwelveSkills.com ↗
+            </a>
+          </div>
         </div>
 
-        <div class="three-col-cards">
-          <article class="photo-card reveal">
-            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=80" alt="Twelve Skills" />
-            <div class="photo-card-body">
-              <span class="eyebrow">BOOK · RETHINK PRESS</span>
+        <div class="books-grid">
+          <article class="book-card">
+            <div class="book-cover book-cover-teal" aria-hidden="true">
+              <span class="book-cover-eyebrow">ED BARROWS &amp; LAURA DOWNING</span>
+              <h4>Twelve Skills</h4>
+              <span class="book-cover-pub">RETHINK PRESS</span>
+            </div>
+            <div class="book-info">
               <h3>Twelve Skills</h3>
-              <p>The 12 core individual leadership competencies across Strategy, Communication, Talent, Teams, Change, and Results.</p>
+              <p class="book-byline"><em>By Ed Barrows and Laura Downing (Rethink Press)</em></p>
+              <p>The individual leadership framework across Strategy, Communication, Talent, Teams, Change, and Results. Includes free companion workbooks &amp; online self-assessment.</p>
             </div>
           </article>
 
-          <article class="photo-card reveal">
-            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="Twelve Skills for Teams" />
-            <div class="photo-card-body">
-              <span class="eyebrow">BOOK · NEW RELEASE</span>
+          <article class="book-card">
+            <div class="book-cover book-cover-red" aria-hidden="true">
+              <span class="book-cover-eyebrow">ED BARROWS &amp; LAURA DOWNING</span>
+              <h4>Twelve Skills for Teams</h4>
+              <span class="book-cover-pub">CLIR SKILLS</span>
+            </div>
+            <div class="book-info">
               <h3>Twelve Skills for Teams</h3>
-              <p>Focused on collective team performance through consistent 1% marginal gains across every team member.</p>
-            </div>
-          </article>
-
-          <article class="photo-card reveal">
-            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Insights Blog" />
-            <div class="photo-card-body">
-              <span class="eyebrow">BLOG · ED BARROWS &amp; LAURA DOWNING</span>
-              <h3>TESE Framework &amp; Teaching Cases</h3>
-              <p>Why great experts stall as new leaders, and how to make your business the teaching case.</p>
+              <p class="book-byline"><em>By Ed Barrows and Laura Downing</em></p>
+              <p>How teams improve through small, consistent 1% marginal gains practiced by every member. Includes free team workbooks and printable tip sheets.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 9. DARK TESTIMONIALS BAND -->
-    <section class="dark-testimonials-band band-night">
+    <!-- 6. INSIGHTS: EXACT 3 BLOG POSTS + NEWSLETTER (#F2EFE9 SAND) -->
+    <section class="insights-band band-sand" id="insights">
       <div class="container">
-        <div class="centered-statement dark-text">
-          <span class="eyebrow eyebrow-light">CLIENT RESULTS</span>
-          <h2>Proven partnership, <em>in their words.</em></h2>
+        <div class="list-header-row">
+          <div>
+            <span class="eyebrow">INSIGHTS</span>
+            <h2>Ideas for leaders who <em>practice at work.</em></h2>
+          </div>
+          <a href="#insights" class="view-all-link">View all posts →</a>
         </div>
 
-        <div class="two-col-dark-quotes">
-          <article class="glass-quote-card reveal">
-            <blockquote>“[Placeholder: Executive sponsor quote highlighting measurable business outcomes and stronger leadership bench strength during the program.]”</blockquote>
-            <cite>[Sponsor Name, VP / L&amp;D Leader, Company]</cite>
+        <div class="three-col-grid">
+          <article class="blog-card">
+            <div class="top-rule-teal"></div>
+            <span class="blog-tag">TEAMS</span>
+            <h3>Define a unified direction: the TESE framework</h3>
+            <p>“Translate, envision, socialize and establish a direction a team can act on.”</p>
+            <span class="blog-author">Ed Barrows</span>
           </article>
-          <article class="glass-quote-card reveal">
-            <blockquote>“[Placeholder: Participant quote from a technical specialist promoted into a leadership role who applied the Twelve Skills on a live project.]”</blockquote>
-            <cite>[Participant Name, Title, Company]</cite>
+
+          <article class="blog-card">
+            <div class="top-rule-teal"></div>
+            <span class="blog-tag">NEW LEADERS</span>
+            <h3>Why great experts stall as new leaders</h3>
+            <p>“Moving from individual contributor to manager requires shifting from technical execution to enabling others.”</p>
+            <span class="blog-author">Laura Downing</span>
           </article>
+
+          <article class="blog-card">
+            <div class="top-rule-teal"></div>
+            <span class="blog-tag">APPLICATION</span>
+            <h3>Make your business the teaching case</h3>
+            <p>“Why applying one leadership skill per week to a live operational challenge beats hypothetical case studies.”</p>
+            <span class="blog-author">Ed Barrows</span>
+          </article>
+        </div>
+
+        <div class="newsletter-strip">
+          <div>
+            <strong>Get practical leadership &amp; team tip sheets delivered to your inbox</strong>
+          </div>
+          <form class="newsletter-form-inline" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your work email" required aria-label="Work email address" />
+            <button type="submit" class="btn btn-pill btn-red btn-sm">Subscribe</button>
+            <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+          </form>
         </div>
       </div>
     </section>
 
-    <!-- 10. FAQ ACCORDION + IMAGE SPLIT -->
-    <section class="faq-band band-paper">
-      <div class="container faq-split-grid">
-        <div class="faq-left">
-          <span class="eyebrow">COMMON QUESTIONS</span>
-          <h2>Here are a few things you might be <em>wondering.</em></h2>
-          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=80" alt="Office workshop" class="faq-img" />
-        </div>
-
-        <div class="accordion-list">
-          <div class="accordion-item is-open">
-            <button type="button" class="accordion-trigger" aria-expanded="true">
-              <span class="acc-title">How much time does Level Up Leaders take each week?</span>
-              <span class="acc-icon">−</span>
-            </button>
-            <div class="accordion-body">
-              <p>Just 90 minutes a week for the live coached cycle, with skills applied directly to daily work on a live business challenge.</p>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false">
-              <span class="acc-title">Who is The 1% Team workshop designed for?</span>
-              <span class="acc-icon">+</span>
-            </button>
-            <div class="accordion-body" hidden>
-              <p>Ideal for 15 to 40 participants (intact or cross-functional teams) delivered in one full day or two half-days.</p>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false">
-              <span class="acc-title">Can we run a shorter cohort?</span>
-              <span class="acc-icon">+</span>
-            </button>
-            <div class="accordion-body" hidden>
-              <p>Yes—a shorter 6-skill focused option ("Level Up in 6") is also available, tailored from assessment results.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. FULL-BLEED DARK CTA BANNER -->
+    <!-- FINAL DARK CTA BANNER -->
     <section class="final-cta-band band-night" id="contact">
-      <div class="container final-cta-inner reveal">
+      <div class="container final-cta-inner">
         <h2>Ready to build your <em>leadership bench?</em></h2>
         <p class="final-cta-sub">
           Schedule a 20-minute call to discuss your managers, your business challenges, and whether a cohort or one-day team session fits best.
         </p>
         <button type="button" class="btn btn-pill btn-red" data-open-modal="booking-modal">
-          Book a 20-Minute Call <span class="btn-arrow">→</span>
+          Book a 20-minute call <span class="btn-arrow">→</span>
         </button>
-      </div>
-    </section>
-
-    <!-- 12. NEWSLETTER BAR -->
-    <section class="newsletter-band band-paper">
-      <div class="container newsletter-flex">
-        <div>
-          <h3>Ideas for leaders who <em>practice at work.</em></h3>
-          <p class="section-lead">Get practical leadership &amp; team tip sheets delivered to your inbox.</p>
-        </div>
-        <form class="newsletter-form-inline" id="newsletterForm">
-          <input type="email" id="newsletterEmail" placeholder="Enter your work email" required aria-label="Work email address" />
-          <button type="submit" class="btn btn-pill btn-red btn-sm">Subscribe</button>
-          <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
-        </form>
       </div>
     </section>
   </main>
 
-  <!-- 13. CONSOLEV DARK FOOTER WITH OVERSIZED WORDMARK -->
+  <!-- DARK FOOTER WITH OVERSIZED WORDMARK -->
   <footer class="site-footer band-night">
     <div class="container footer-grid">
       <div class="footer-col">
@@ -403,14 +505,14 @@
       </div>
       <div class="footer-col">
         <h4>Programs</h4>
-        <a href="#approach">What We Do</a>
+        <a href="#approach">Our Approach</a>
         <a href="#programs">Level Up Leaders</a>
         <a href="#programs">The 1% Team</a>
       </div>
       <div class="footer-col">
         <h4>Resources</h4>
         <a href="#books">Books &amp; Workbooks</a>
-        <a href="#insights">Blog &amp; Insights</a>
+        <a href="#insights">Insights</a>
         <a href="#" data-open-modal="resources-modal">Free Tip Sheets</a>
       </div>
       <div class="footer-col">
@@ -434,7 +536,7 @@
     <div class="modal-dialog">
       <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
       <span class="eyebrow">FREE 20-MINUTE CONSULTATION</span>
-      <h2 id="bookingModalTitle">Book a 20-Minute Call</h2>
+      <h2 id="bookingModalTitle">Book a 20-minute call</h2>
       <p class="modal-subtitle">Discuss your leaders, live business challenges, and the right format for your organization.</p>
 
       <form id="bookingForm" class="modal-form">
@@ -468,7 +570,7 @@
           </div>
         </div>
 
-        <button type="submit" class="btn btn-pill btn-red btn-full">Confirm 20-Minute Call</button>
+        <button type="submit" class="btn btn-pill btn-red btn-full">Confirm 20-minute call</button>
       </form>
       <div class="modal-success" id="bookingSuccess" hidden>
         <h3>Consultation Request Received</h3>
