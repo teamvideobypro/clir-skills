@@ -288,6 +288,41 @@ section { padding: 84px 0; }
 .tip-preview-box li { margin-bottom: 6px; }
 .modal-success { background: var(--tint); border: 1px solid rgba(55, 134, 142, 0.3); border-radius: var(--radius); padding: 24px; text-align: center; }
 
+.btn-arrow { transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1); display: inline-block; }
+.btn:hover .btn-arrow { transform: translateX(4px); }
+
+/* Scroll-triggered & entrance animations (Sterling Framer style) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.horiz-card-media, .insight-card { overflow: hidden; }
+.horiz-card-media img, .insight-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.horiz-card:hover .horiz-card-media img,
+.insight-card:hover .insight-img {
+  transform: scale(1.03);
+}
+
+.stat-card, .process-card, .stagger-quote-card, .insight-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+.stat-card:hover, .process-card:hover, .insight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
 @media (max-width: 1024px) {
   .nav-links, .nav-ext-link { display: none; }
   .mobile-menu-btn { display: flex; }
