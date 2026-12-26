@@ -76,3 +76,21 @@
   .v2-hero-grid, .v2-sticky-split, .v2-top-cycle-wrap, .v2-three-steps, .v2-banner-row, .v2-progress-bar, .v2-zig-row, .v2-zig-reverse, .v2-mag-grid, .v2-contact-grid { grid-template-columns: 1fr; }
   .v2-sticky-col { position: static; }
 }
+
+/* Magic UI BlurFade text animation (V2) */
+@keyframes blurFadeIn {
+  from { opacity: 0; filter: blur(6px); transform: translateY(8px); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
+.v2-blur-fade {
+  animation: blurFadeIn 500ms var(--ease-out) both;
+  animation-delay: var(--bf-delay, 0ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-blur-fade {
+    animation: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
