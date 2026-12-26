@@ -185,45 +185,40 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Free Resources Modal Tip Tabs & Form Submit
+  // 6. Free Resources Modal Tip Tabs & Form Submit (Verbatim from Twelve Skills tip sheets.pdf)
   const tipData = {
     strategy: {
-      badge: 'STRATEGY · TWELVE SKILLS',
-      title: 'Mastering Strategic Thinking',
+      badge: 'STRATEGY · TWELVE SKILLS: TIP SHEET 1',
       bullets: [
-        '<strong>Connect daily work to enterprise strategy:</strong> Ask "How does this priority move our top-level objective?" before approving new tasks.',
-        '<strong>Spot emerging patterns early:</strong> Dedicate 30 minutes weekly to reviewing customer friction and market shifts.'
+        '<strong>1. Mastering Strategic Thinking:</strong> Take a broad view, spot patterns early and set a strategy that can adapt. <strong>Try this:</strong> Block regular time to gather, analyze, project and strategize.',
+        '<strong>2. Unlocking Problem Solving:</strong> Find the real problem before the fix: define, decompose, analyze, then act. <strong>Try this:</strong> List every possible cause before you choose a solution.'
       ]
     },
     communication: {
-      badge: 'COMMUNICATION · TWELVE SKILLS',
-      title: 'Developing Clear Messaging',
+      badge: 'COMMUNICATION · TWELVE SKILLS: TIP SHEET 1',
       bullets: [
-        '<strong>Lead with the headline:</strong> State the decision, action, or recommendation in the first two sentences.',
-        '<strong>Tailor to the stakeholder:</strong> Frame operational updates around business impact when briefing senior executives.'
+        '<strong>3. Enhancing Executive Presence:</strong> Project confidence and control, so others see a leader they can trust. <strong>Try this:</strong> Dress for the role you want while staying true to yourself.',
+        '<strong>4. Developing Clear Messaging:</strong> Good ideas count only if others grasp them. Shape the message to its audience. <strong>Try this:</strong> Cut extra words and end with one key takeaway or request.'
       ]
     },
     teams: {
-      badge: 'TEAMS · TWELVE SKILLS FOR TEAMS',
-      title: 'Building 1% Marginal Gains',
+      badge: 'TEAMS · TWELVE SKILLS: TIP SHEET 1',
       bullets: [
-        '<strong>Make improvement collective:</strong> Every team member commits to one 1% habit shift they can apply tomorrow.',
-        '<strong>Align with TESE:</strong> Translate, Envision, Socialize, and Establish a unified team direction.'
+        '<strong>7. Invigorating Team Building:</strong> Great teams share a purpose, clear roles and accountability to each other. <strong>Try this:</strong> Write a team charter with deliverables, budget and deadlines.',
+        '<strong>8. Improving Group Collaboration:</strong> Unite people beyond your control around a purpose they share. <strong>Try this:</strong> First ask whether one person or a small group could do it.'
       ]
     },
     results: {
-      badge: 'RESULTS · TWELVE SKILLS',
-      title: 'Driving Focused Execution',
+      badge: 'RESULTS · TWELVE SKILLS: TIP SHEET 1',
       bullets: [
-        '<strong>Limit work in progress:</strong> Pick three high-leverage measures for a stalled initiative and review them weekly.',
-        '<strong>Close the loop:</strong> End every team check-in with clear owners, deliverables, and dates.'
+        '<strong>11. Driving Focused Execution:</strong> Turn strategy into measurable action, and drop low-impact work. <strong>Try this:</strong> List all your projects and cut any that don\'t serve the strategy.',
+        '<strong>12. Achieving Top-Tier Performance:</strong> Sustain outstanding results through strategy, execution and culture. <strong>Try this:</strong> Look for small 1% improvements, and recognize top contributors.'
       ]
     }
   };
 
   const tipTabs = document.querySelectorAll('.tip-tab');
   const tipBadge = document.getElementById('tipBadge');
-  const tipTitle = document.getElementById('tipTitle');
   const tipBullets = document.getElementById('tipBullets');
 
   tipTabs.forEach((tab) => {
@@ -236,8 +231,22 @@ document.addEventListener('DOMContentLoaded', () => {
       tab.classList.add('is-active');
 
       tipBadge.textContent = data.badge;
-      tipTitle.textContent = data.title;
       tipBullets.innerHTML = data.bullets.map((b) => `<li>${b}</li>`).join('');
+    });
+  });
+
+  // Hero Layout A / B Preview Toggle
+  const heroSection = document.getElementById('heroSection');
+  const layoutToggleBtns = document.querySelectorAll('.layout-toggle-btn');
+  layoutToggleBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      layoutToggleBtns.forEach((b) => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      if (btn.dataset.heroLayout === 'b') {
+        heroSection.classList.add('is-layout-b');
+      } else {
+        heroSection.classList.remove('is-layout-b');
+      }
     });
   });
 
