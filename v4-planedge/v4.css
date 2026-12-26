@@ -1,9 +1,80 @@
 .v4-hero { padding: 84px 0; background-color: var(--night); color: var(--white); background-image: radial-gradient(rgba(124, 194, 201, 0.14) 1px, transparent 1px); background-size: 24px 24px; }
-.v4-hero .eyebrow { color: #7CC2C9; }
 .v4-hero-grid { display: grid; grid-template-columns: 1.15fr 0.95fr; gap: 48px; align-items: center; }
 .v4-hero-sub { font-size: 1.15rem; color: rgba(255, 255, 255, 0.85); margin-bottom: 24px; }
-.v4-hero .btn-outline-teal { color: var(--white); border-color: rgba(255, 255, 255, 0.4); }
 .v4-hero-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: var(--shadow-md); }
 .v4-micro { margin-top: 14px; font-size: 0.9rem; }
 .v4-micro a { color: #7CC2C9; }
-@media (max-width: 900px) { .v4-hero-grid { grid-template-columns: 1fr; } }
+
+/* V4 Results: 4/8 split with left teal border bar */
+.v4-split-4-8 { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; align-items: start; }
+.v4-client-list { display: flex; flex-direction: column; gap: 6px; margin: 16px 0 8px; font-weight: 700; letter-spacing: 0.08em; }
+.v4-quotes-stack { display: flex; flex-direction: column; gap: 24px; }
+.v4-quote-item { margin: 0; padding-left: 24px; border-left: 3px solid var(--teal); font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.45; }
+.v4-quote-item cite { display: block; margin-top: 8px; font-family: var(--font-sans); font-style: normal; font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+
+/* V4 Challenge: Giant faded numbers + vertical dividers */
+.v4-divide-3 { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.v4-col-item { padding: 32px 24px; border-right: 1px solid var(--border); }
+.v4-col-item:last-child { border-right: none; }
+.v4-giant-num { display: block; font-family: var(--font-serif); font-size: 3rem; line-height: 1; color: rgba(55, 134, 142, 0.25); margin-bottom: 12px; }
+.v4-col-item p { margin: 0; color: var(--muted); }
+.v4-closing { margin-top: 24px; font-family: var(--font-serif); font-size: 1.15rem; color: var(--deep-teal); }
+
+/* V4 Approach (Light): Left cycle + Right step list */
+.v4-approach-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: center; }
+.v4-light-cycle { background: var(--sand); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; text-align: center; }
+.v4-light-cycle .cycle-center-title { color: var(--ink); }
+.v4-light-cycle .cycle-center-sub { color: var(--teal); }
+.v4-cycle-readout { margin-top: 18px; font-size: 0.9rem; color: var(--ink); }
+.v4-step-list { display: flex; flex-direction: column; gap: 20px; }
+.v4-step-row { padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+.v4-step-row p { margin: 0; color: var(--muted); }
+
+/* V4 Programs: Asymmetric 7/5 */
+.v4-asym-7-5 { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; }
+.v4-flagship-dark { border-radius: var(--radius-lg); padding: 36px; }
+.v4-flagship-dark h3 { color: var(--white); font-size: 1.65rem; }
+.v4-flagship-dark p, .v4-flagship-dark li { color: rgba(255,255,255,0.85); }
+.v4-flagship-dark ul { padding-left: 18px; margin: 16px 0 24px; }
+.v4-entry-light { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
+.v4-entry-light ul { padding-left: 18px; margin: 14px 0 16px; color: var(--muted); }
+.v4-addon { font-size: 0.86rem; color: var(--muted); margin-bottom: 18px; }
+
+/* V4 How It Works (Dark 4-col) */
+.v4-dark-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.v4-dark-tile { background: rgba(255,255,255,0.05); border: 1px solid var(--border-dark); border-radius: var(--radius); padding: 24px; }
+.v4-dark-tile h3 { color: var(--white); }
+.v4-dark-tile p { margin: 0; color: rgba(255,255,255,0.78); font-size: 0.9rem; }
+
+/* V4 About: 4/8 Founder rows */
+.v4-founder-rows { display: flex; flex-direction: column; gap: 20px; }
+.v4-founder-row { display: grid; grid-template-columns: 140px 1fr; gap: 20px; align-items: center; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+.v4-founder-row p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+
+/* V4 Insights: Newspaper List View */
+.v4-news-list { border-top: 1px solid var(--border); }
+.v4-news-row { display: grid; grid-template-columns: 130px 1fr 180px; gap: 24px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--border); }
+.v4-news-row h3 { margin: 0 0 4px; font-size: 1.2rem; }
+.v4-news-row p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+
+/* V4 Books: Centered 2-Col Vertical Shelf */
+.v4-shelf-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 820px; margin: 0 auto 32px; text-align: center; }
+.v4-shelf-item { display: flex; flex-direction: column; align-items: center; }
+.v4-shelf-item img, .v4-shelf-item .book-cover { margin-bottom: 16px; }
+.v4-shelf-ctas { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+/* V4 Contact & Footer */
+.v4-contact-split { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+.v4-contact-split h2 { margin: 0; }
+.v4-contact-inline { margin: 10px 0 0; font-size: 0.9rem; color: rgba(255,255,255,0.8); }
+.v4-contact-inline a { color: var(--white); font-weight: 700; }
+.v4-footer { padding: 28px 0; border-top: 1px solid var(--border-dark); }
+.v4-footer-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.v4-fleft { display: flex; align-items: center; gap: 16px; color: rgba(255,255,255,0.75); font-size: 0.86rem; }
+.v4-fright { display: flex; gap: 20px; flex-wrap: wrap; }
+.v4-fright a { color: rgba(255,255,255,0.8); font-size: 0.86rem; }
+
+@media (max-width: 900px) {
+  .v4-hero-grid, .v4-split-4-8, .v4-divide-3, .v4-approach-grid, .v4-asym-7-5, .v4-dark-4, .v4-founder-row, .v4-news-row, .v4-shelf-2 { grid-template-columns: 1fr; }
+  .v4-col-item { border-right: none; border-bottom: 1px solid var(--border); }
+}

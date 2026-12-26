@@ -4,3 +4,100 @@
 .v3-hero .hero-cta-row { justify-content: center; }
 .v3-hero-img { width: 100%; max-width: 880px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
 .v3-micro { margin-top: 14px; font-size: 0.9rem; }
+.v3-center-head { text-align: center; max-width: 720px; margin: 0 auto 40px; }
+
+/* V3 Results: Trust pills + Bento quotes */
+.v3-trust-pills { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 20px 0 8px; }
+.v3-trust-pills span { background: var(--white); border: 1px solid var(--border); padding: 8px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem; letter-spacing: 0.08em; }
+.v3-bento-quotes { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; }
+.v3-quote-teal { background: var(--tint); border: 1px solid rgba(55,134,142,0.25); border-radius: var(--radius-lg); padding: 32px; }
+.v3-quote-white { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
+.v3-quote-icon { font-family: var(--font-serif); font-size: 2.5rem; line-height: 1; color: var(--teal); display: block; margin-bottom: 8px; }
+.v3-bento-quotes blockquote { margin: 0 0 14px; font-family: var(--font-serif); font-size: 1.2rem; }
+.v3-bento-quotes cite { font-style: normal; font-size: 0.84rem; color: var(--muted); font-weight: 600; }
+
+/* V3 Challenge: 3 Elevated Bento Cards */
+.v3-bento-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 28px; }
+.v3-bento-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); }
+.v3-top-teal { border-top: 4px solid var(--teal); }
+.v3-top-deep { border-top: 4px solid var(--deep-teal); }
+.v3-top-red { border-top: 4px solid var(--red); }
+.v3-bento-card p { margin: 0; color: var(--muted); }
+.v3-callout-pill { text-align: center; background: var(--tint); color: var(--deep-teal); font-weight: 600; padding: 14px 24px; border-radius: 999px; max-width: 720px; margin: 0 auto; }
+
+/* V3 Approach: Horizontal Tabbed Cycle */
+.v3-cycle-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.v3-tab-btn { background: rgba(255,255,255,0.08); border: 1px solid var(--border-dark); color: var(--white); padding: 10px 20px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+.v3-tab-btn.is-active { background: var(--teal); border-color: var(--teal); }
+.v3-tab-red.is-active { background: var(--red); border-color: var(--red); }
+.v3-cycle-panel { max-width: 680px; margin: 0 auto 32px; background: rgba(255,255,255,0.06); border: 1px solid var(--border-dark); border-radius: var(--radius); padding: 28px; text-align: center; }
+.v3-cycle-panel h3 { color: var(--white); }
+.v3-cycle-panel p { color: rgba(255,255,255,0.85); }
+.v3-cycle-out { font-size: 0.85rem; color: #7CC2C9; font-weight: 600; }
+.v3-step-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.v3-pill-item { background: rgba(255,255,255,0.04); border: 1px solid var(--border-dark); border-radius: var(--radius); padding: 16px; font-size: 0.86rem; color: rgba(255,255,255,0.85); }
+
+/* V3 Programs: Comparison Matrix */
+.v3-matrix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 20px; }
+.v3-matrix-card { border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; background: var(--white); }
+.v3-matrix-head { padding: 22px 28px; color: var(--white); }
+.v3-head-teal { background: var(--teal); }
+.v3-head-red { background: var(--red); }
+.v3-matrix-head span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; opacity: 0.9; }
+.v3-matrix-head h3 { color: var(--white); margin: 4px 0 0; }
+.v3-matrix-body { padding: 28px; display: flex; flex-direction: column; flex: 1; }
+.v3-matrix-body ul { list-style: none; padding: 0; margin: 16px 0 24px; flex: 1; }
+.v3-matrix-body li { margin-bottom: 10px; font-size: 0.92rem; }
+.v3-addon { text-align: center; color: var(--muted); margin-bottom: 28px; }
+.v3-mid-dark-cta { border-radius: var(--radius-lg); padding: 36px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.v3-mid-dark-cta h3 { color: var(--white); margin: 0; }
+
+/* V3 How It Works: Vertical Timeline */
+.v3-timeline { position: relative; max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+.v3-timeline::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: var(--teal); transform: translateX(-50%); }
+.v3-tl-item { display: flex; align-items: center; width: 50%; position: relative; }
+.v3-tl-left { align-self: flex-start; padding-right: 36px; }
+.v3-tl-right { align-self: flex-end; padding-left: 36px; }
+.v3-tl-badge { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: var(--teal); color: var(--white); font-weight: 700; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; }
+.v3-tl-left .v3-tl-badge { right: -17px; }
+.v3-tl-right .v3-tl-badge { left: -17px; }
+.v3-tl-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; width: 100%; }
+.v3-tl-card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+
+/* V3 Founders: Vertical Portrait-Top */
+.v3-founders-vertical { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.v3-founder-vcard { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; text-align: center; }
+.v3-vphoto { height: 220px; background: var(--sand); border: 1px dashed rgba(29,29,27,0.25); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; padding: 16px; font-size: 0.82rem; color: var(--muted); margin-bottom: 18px; }
+.v3-founder-vcard p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+/* V3 Insights & Split Newsletter */
+.v3-equal-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 28px; }
+.v3-blog-eq { border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.v3-blog-eq p { flex: 1; color: var(--muted); font-size: 0.92rem; }
+.v3-split-newsletter { border-radius: var(--radius); padding: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+
+/* V3 Books: Tabbed Dark Band */
+.v3-book-toggle { display: inline-flex; gap: 6px; background: rgba(255,255,255,0.08); padding: 5px; border-radius: 999px; margin-top: 16px; }
+.v3-btab { background: transparent; border: none; color: rgba(255,255,255,0.8); padding: 8px 18px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+.v3-btab.is-active { background: var(--white); color: var(--night); }
+.v3-book-showcase { display: grid; grid-template-columns: 160px 1fr; gap: 32px; align-items: center; max-width: 780px; margin: 0 auto; background: rgba(255,255,255,0.05); border: 1px solid var(--border-dark); border-radius: var(--radius-lg); padding: 32px; }
+.v3-book-showcase[hidden] { display: none; }
+.v3-book-showcase h3 { color: var(--white); }
+.v3-book-by { color: #7CC2C9; font-size: 0.9rem; }
+
+/* V3 Contact & 3-Col Footer */
+.v3-cta-card { border-radius: var(--radius-lg); padding: 56px 32px; text-align: center; }
+.v3-cta-card h2 { color: var(--white); }
+.v3-contact-meta { margin: 16px 0 0; color: rgba(255,255,255,0.8); font-size: 0.92rem; }
+.v3-contact-meta a { color: var(--white); font-weight: 700; }
+.v3-footer { padding: 48px 0; border-top: 1px solid var(--border); }
+.v3-footer-3col { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+.v3-fcol { display: flex; flex-direction: column; gap: 8px; }
+.v3-fcol h4 { font-family: var(--font-sans); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.1em; }
+
+@media (max-width: 900px) {
+  .v3-bento-quotes, .v3-bento-3, .v3-step-pills, .v3-matrix-grid, .v3-founders-vertical, .v3-equal-3, .v3-book-showcase, .v3-footer-3col { grid-template-columns: 1fr; }
+  .v3-timeline::before { left: 17px; }
+  .v3-tl-item { width: 100%; padding-left: 48px; padding-right: 0; }
+  .v3-tl-left .v3-tl-badge, .v3-tl-right .v3-tl-badge { left: 0; right: auto; }
+}
