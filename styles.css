@@ -85,7 +85,7 @@ section { padding: 76px 0; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 20px; }
 .brand-logo { display: inline-flex; align-items: center; color: var(--ink); flex-shrink: 0; }
 .brand-logo-img { height: 38px; width: auto; object-fit: contain; display: block; }
-.footer-logo-img { height: 36px; background: var(--paper); padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+.footer-logo-img { height: 36px; width: auto; align-self: flex-start; background: var(--paper); padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
 .nav-links { display: flex; align-items: center; gap: 18px; }
 .nav-links a { font-size: 0.84rem; font-weight: 500; color: var(--ink); white-space: nowrap; }
 .nav-links a:hover { color: var(--teal); }
@@ -324,6 +324,11 @@ section { padding: 76px 0; }
 
 @media (max-width: 720px) {
   section { padding: 52px 0; }
+  .nav-inner { gap: 8px; }
+  .nav-actions { gap: 8px; }
+  .nav-actions .btn-sm { padding: 7px 12px; font-size: 0.76rem; white-space: nowrap; }
+  .mobile-menu-btn { flex-shrink: 0; }
+  .brand-logo-img { height: 30px; }
   .consolev-hero.is-layout-b { grid-template-columns: 1fr; }
   .consolev-hero.is-layout-b .hero-inner { padding: 64px 20px 32px; }
   .consolev-hero.is-layout-b .hero-split-media img { height: 280px; }
