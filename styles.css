@@ -330,3 +330,19 @@ section { padding: 76px 0; }
   .two-col-quotes, .three-col-grid, .cycle-interactive-wrap, .process-grid-2x2, .pillars-grid, .founder-media-row, .book-card, .form-row { grid-template-columns: 1fr; }
   .book-cover-img, .book-cover { margin: 0 auto; }
 }
+
+/* REVEAL ANIMATION (Emil Kowalski ease-out, GPU transform + opacity only) */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 450ms var(--ease-out), transform 450ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transform: none; transition: opacity 200ms ease; transition-delay: 0ms; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { transform: translateY(-1px); }
+}

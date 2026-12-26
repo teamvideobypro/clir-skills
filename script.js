@@ -343,11 +343,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 10. Scroll-triggered Reveal Animations (Sterling Framer style)
+  // 10. Scroll-triggered Reveal Animations (40ms stagger, GPU transform + opacity)
   const revealTargets = document.querySelectorAll(
-    '.editorial-split, .stat-card, .horiz-card, .step-card, .cycle-explorer-card, .application-drawer-card, .process-card, .founder-card-dark, .stagger-quote-card, .insight-card, .final-cta-inner'
+    '.v2-num-row, .v2-banner-row, .v2-progress-step, .v2-zig-row, .v2-mag-featured, .v2-mag-compact, .v3-bento-card, .v3-matrix-card, .v3-tl-item, .v3-founder-vcard, .v3-blog-eq, .v4-col-item, .v4-flagship-dark, .v4-entry-light, .v4-dark-tile, .v4-founder-row, .v4-news-row, .v4-shelf-item, .book-card'
   );
-  revealTargets.forEach((el) => el.classList.add('reveal'));
+  revealTargets.forEach((el, idx) => {
+    el.classList.add('reveal');
+    el.style.setProperty('--reveal-delay', `${(idx % 4) * 40}ms`);
+  });
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
@@ -359,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
     );
     revealTargets.forEach((el) => observer.observe(el));
   } else {
