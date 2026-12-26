@@ -85,7 +85,7 @@ section { padding: 76px 0; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 20px; }
 .brand-logo { display: inline-flex; align-items: center; color: var(--ink); flex-shrink: 0; }
 .brand-logo-img { height: 38px; width: auto; object-fit: contain; display: block; }
-.footer-logo-img { height: 36px; background: var(--paper); padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+.footer-logo-img { height: 36px; width: auto; align-self: flex-start; background: var(--paper); padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
 .nav-links { display: flex; align-items: center; gap: 18px; }
 .nav-links a { font-size: 0.84rem; font-weight: 500; color: var(--ink); white-space: nowrap; }
 .nav-links a:hover { color: var(--teal); }
@@ -352,8 +352,11 @@ html, body { overflow-x: clip; }
 @media (max-width: 720px) {
   .container { padding: 0 16px; }
   section { padding: 48px 0; }
-  .nav-inner { height: 64px; }
-  .brand-logo-img { height: 32px; }
+  .nav-inner { height: 64px; gap: 8px; }
+  .nav-actions { gap: 8px; }
+  .nav-actions .btn-sm { padding: 7px 12px; font-size: 0.76rem; white-space: nowrap; }
+  .mobile-menu-btn { flex-shrink: 0; }
+  .brand-logo-img { height: 30px; }
   .btn, .mobile-nav a, .tip-tab, .v3-tab-btn, .slot-btn { min-height: 44px; }
   .newsletter-form-inline { width: 100%; }
   .newsletter-form-inline input { min-width: 0; width: 100%; }
