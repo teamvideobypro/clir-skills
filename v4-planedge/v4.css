@@ -1,0 +1,9 @@
+.v4-hero { padding: 84px 0; background-color: var(--night); color: var(--white); background-image: radial-gradient(rgba(124, 194, 201, 0.14) 1px, transparent 1px); background-size: 24px 24px; }
+.v4-hero .eyebrow { color: #7CC2C9; }
+.v4-hero-grid { display: grid; grid-template-columns: 1.15fr 0.95fr; gap: 48px; align-items: center; }
+.v4-hero-sub { font-size: 1.15rem; color: rgba(255, 255, 255, 0.85); margin-bottom: 24px; }
+.v4-hero .btn-outline-teal { color: var(--white); border-color: rgba(255, 255, 255, 0.4); }
+.v4-hero-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: var(--shadow-md); }
+.v4-micro { margin-top: 14px; font-size: 0.9rem; }
+.v4-micro a { color: #7CC2C9; }
+@media (max-width: 900px) { .v4-hero-grid { grid-template-columns: 1fr; } }

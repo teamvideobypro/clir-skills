@@ -1,0 +1,6 @@
+.v2-hero { padding: 72px 0; }
+.v2-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+.v2-hero-sub { font-size: 1.15rem; color: var(--muted); margin-bottom: 24px; }
+.v2-hero-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.v2-micro { margin-top: 14px; font-size: 0.9rem; }
+@media (max-width: 900px) { .v2-hero-grid { grid-template-columns: 1fr; } }
