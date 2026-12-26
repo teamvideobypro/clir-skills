@@ -346,3 +346,20 @@ section { padding: 76px 0; }
 @media (hover: hover) and (pointer: fine) {
   .btn:hover { transform: translateY(-1px); }
 }
+
+/* Mobile Responsive & Touch-Target Polish (/design-ui-audit) */
+html, body { overflow-x: clip; }
+@media (max-width: 720px) {
+  .container { padding: 0 16px; }
+  section { padding: 48px 0; }
+  .nav-inner { height: 64px; }
+  .brand-logo-img { height: 32px; }
+  .btn, .mobile-nav a, .tip-tab, .v3-tab-btn, .slot-btn { min-height: 44px; }
+  .newsletter-form-inline { width: 100%; }
+  .newsletter-form-inline input { min-width: 0; width: 100%; }
+  .hero-cta-row .btn, .books-actions .btn, .v4-shelf-ctas .btn { width: 100%; }
+  .v2-quote-carousel blockquote { font-size: 1.3rem; }
+  .v2-banner-row { padding: 22px 18px; }
+  .v3-cta-card { padding: 36px 20px; }
+  .v4-flagship-dark, .v4-entry-light { padding: 24px 18px; }
+}
