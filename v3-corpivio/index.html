@@ -7,13 +7,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="stylesheet" href="v3.css" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/v3-corpivio/v3.css" />
 </head>
 <body>
   <header class="site-header" id="top">
     <div class="container nav-inner">
-      <a href="#top" class="brand-logo" aria-label="CLIR Skills Home"><img src="../images/clir-skills-logo.png" alt="CLIR Skills" class="brand-logo-img" /></a>
+      <a href="#top" class="brand-logo" aria-label="CLIR Skills Home"><img src="/images/clir-skills-logo.png" alt="CLIR Skills" class="brand-logo-img" /></a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#results">Results</a><a href="#challenge">The Challenge</a><a href="#approach">Our Approach</a>
         <a href="#programs">Programs</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#insights">Insights</a>
@@ -184,7 +184,7 @@
           </div>
         </div>
         <div class="v3-book-showcase" id="v3Book1">
-          <img src="../images/twelve-skills-cover.jpg" alt="Twelve Skills book cover" class="book-cover-img" />
+          <img src="/images/twelve-skills-cover.jpg" alt="Twelve Skills book cover" class="book-cover-img" />
           <div><h3>Twelve Skills</h3><p class="v3-book-by"><em>By Ed Barrows and Laura Downing (Rethink Press)</em></p><p>The individual leadership framework across Strategy, Communication, Talent, Teams, Change, and Results.</p><div class="books-actions"><button type="button" class="btn btn-pill btn-red btn-sm" data-open-modal="resources-modal">Download Free Tip Sheets</button><a href="https://twelveskills.com/" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-glass btn-sm">Visit TwelveSkills.com ↗</a></div></div>
         </div>
         <div class="v3-book-showcase" id="v3Book2" hidden>
@@ -209,7 +209,7 @@
 
   <footer class="v3-footer band-paper">
     <div class="container v3-footer-3col">
-      <div><img src="../images/clir-skills-logo.png" alt="CLIR Skills" class="brand-logo-img" /><p class="footer-tagline"><em>Execute with Skills.</em> · © 2026 CLIR Skills</p></div>
+      <div><img src="/images/clir-skills-logo.png" alt="CLIR Skills" class="brand-logo-img" /><p class="footer-tagline"><em>Execute with Skills.</em> · © 2026 CLIR Skills</p></div>
       <div class="v3-fcol"><h4>Quick Links</h4><a href="#insights">Insights</a><a href="https://twelveskills.com/" target="_blank" rel="noopener noreferrer">TwelveSkills.com ↗</a></div>
       <div class="v3-fcol"><h4>Connect</h4><a href="https://www.linkedin.com/groups/12826353" target="_blank" rel="noopener noreferrer">LinkedIn Group</a><a href="#top">Back to top ↑</a></div>
     </div>
@@ -218,7 +218,7 @@
   <!-- Modals -->
   <div class="modal-overlay" id="booking-modal" hidden role="dialog" aria-modal="true"><div class="modal-dialog"><button type="button" class="modal-close" data-close-modal>&times;</button><h2>Book a 20-minute call</h2><form id="bookingForm" class="modal-form"><div class="form-group"><label for="bookingInterest">Area of Interest</label><select id="bookingInterest" required><option value="Level Up Leaders Cohort">Level Up Leaders Cohort</option><option value="The 1% Team Workshop">The 1% Team Workshop</option><option value="Executive Coaching">1-on-1 Executive Coaching</option></select></div><div class="form-row"><div class="form-group"><label for="bookingName">Your Name</label><input type="text" id="bookingName" required /></div><div class="form-group"><label for="bookingEmail">Work Email</label><input type="email" id="bookingEmail" required /></div></div><button type="submit" class="btn btn-pill btn-red btn-full">Confirm 20-minute call</button></form><div class="modal-success" id="bookingSuccess" hidden><h3>Consultation Request Received</h3><p id="bookingSuccessMsg"></p></div></div></div>
   <div class="modal-overlay" id="resources-modal" hidden role="dialog" aria-modal="true"><div class="modal-dialog modal-dialog-wide"><button type="button" class="modal-close" data-close-modal>&times;</button><h2>Twelve Skills Tip Sheets &amp; Workbooks</h2><div class="tips-preview-tabs" role="tablist"><button type="button" class="tip-tab is-active" data-tip="strategy">Strategy</button><button type="button" class="tip-tab" data-tip="communication">Communication</button><button type="button" class="tip-tab" data-tip="teams">Teams</button><button type="button" class="tip-tab" data-tip="results">Results</button></div><div class="tip-preview-box" id="tipPreviewBox"><span class="tip-badge" id="tipBadge">STRATEGY · TWELVE SKILLS: TIP SHEET 1</span><ul id="tipBullets"><li><strong>1. Mastering Strategic Thinking:</strong> Take a broad view, spot patterns early and set a strategy that can adapt. <strong>Try this:</strong> Block regular time to gather, analyze, project and strategize.</li><li><strong>2. Unlocking Problem Solving:</strong> Find the real problem before the fix: define, decompose, analyze, then act. <strong>Try this:</strong> List every possible cause before you choose a solution.</li></ul><p class="tip-source-note">Source: Barrows and Downing, <em>Twelve Skills</em> (Rethink Press, 2023).</p></div><form id="resourcesForm" class="modal-form"><div class="form-row"><div class="form-group"><label for="resourceEmail">Work Email</label><input type="email" id="resourceEmail" required /></div><div class="form-group form-group-btn"><button type="submit" class="btn btn-pill btn-red btn-full">Download 24 Tip Sheets (PDF)</button></div></div></form><div class="modal-success" id="resourcesSuccess" hidden><h3>Your Tip Sheets Are Ready</h3></div></div></div>
-  <script src="../script.js"></script>
+  <script src="/script.js"></script>
   <script>
     const v3Cycle = {
       review: { title: '01. Review', action: "Assess the skill and tailor content to the organization's needs.", out: 'Output: A focused, tailored session' },
