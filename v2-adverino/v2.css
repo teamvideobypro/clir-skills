@@ -52,7 +52,7 @@
 .v2-zig-img { min-height: 180px; }
 
 /* V2 Insights: 7/5 Magazine */
-.v2-mag-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; }
+.v2-mag-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; margin-bottom: 28px; }
 .v2-mag-featured { background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }
 .v2-mag-featured h3 { font-size: 1.8rem; }
 .v2-mag-stack { display: flex; flex-direction: column; gap: 16px; }
